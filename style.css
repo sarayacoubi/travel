@@ -1,0 +1,193 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family: "Lobster Two", sans-serif;
+}
+a{
+    text-decoration:none;
+}
+li{
+    list-style:none;
+}
+header{
+    margin:0.6rem 3rem;
+    position:fiexed;
+    top:0;
+    left:0;
+    with:100%;
+    /* background-color:rgb(177, 167, 236);opacity:0.; */
+}
+section{
+    padding:2rem;
+}
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.logo{
+    display:flex;
+    align-items:center;
+
+}
+.logo img{
+    width:100px;
+}
+.logo h1{
+    font-size:3rem;
+    text-transform:uppercase;
+}
+.logo h1 span{
+    color: #00008B;
+
+}
+.navlinks{
+    display:flex;
+  
+    justify-content:space-between;
+    gap:6rem;
+    font-size:2rem;
+    text-transform:capitalize;
+    cursor:pointer;
+}
+.navlinks li:hover{
+    color: #00008B;
+}
+.home-container{
+    height:100vh;
+    background-image:url(img/sidi-bou-said.png);
+    background-position:center;
+    background-size:cover;
+position:relative;
+display:flex;
+
+align-items:center;
+justify-content:center;
+
+}
+
+.home-content{
+    padding:3rem;
+    width:50%;
+    position:absolute;
+    right:0;
+    backdrop-filter: blur(8px);
+    border-radius:3rem;
+    text-align:center;
+}
+.home-content h1{
+    color: #8A2BE2;
+    font-size:3rem;
+}
+.home-content p{
+    font-size:1.5rem;
+}
+.home-content button{
+    padding:10px 15px;
+    border: 3px #8A2BE2 solid;
+    border-radius:10px;
+    font-size:1.2rem;
+    color: #8A2BE2;
+    font-weight:bold;
+    background-color: transparent;
+}
+.destination{
+    margin-top:3rem;
+}
+.section-title{
+    text-align:center;
+    margin:2rem auto;
+    font-size: 4rem;
+    text-transform:capitalize;
+}
+.section-title span{
+    color: #00008B;
+}
+.destination-container{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+   
+
+}
+.card{
+    justify-self:center;
+    text-align:center;
+    width:18rem;
+}
+.card-body h5{
+    font-size: 2rem;
+    color: #8A2BE2;
+}
+.card-body p{
+    font-size:1.3rem;
+}
+.card-body a{
+    font-size:1.6rem;
+}
+.form-label{
+    font-size:2rem;
+    text-transform:capitalize;
+    color: #00008B;
+}
+.mb-3 input,
+.mb-3 textarea{
+    font-size:1.3rem;
+}
+form .btn{
+   font-size:2rem;
+   text-transform:capitalize;
+}
+
+.menu{
+    font-size:2rem;
+    color: #00008B;
+    display:none;
+}
+
+
+
+@media  screen and (max-width:1050px){
+    .menu{
+        display:block;
+    }
+    .navlinks{
+        display:none;
+    }
+    .destination-container{
+    grid-template-columns:1fr 1fr ;
+}
+.card{
+    margin-top:3rem;
+}
+}
+
+@media screen and (max-width:850px){
+    .logo h1{
+        font-size:1rem;
+    }
+
+  
+.home-content h1{
+    color: #8A2BE2;
+    font-size:1.8rem;
+}
+.home-content p{
+    font-size:0.9rem;
+}
+.home-content button{
+    font-size:0.9rem;
+}
+   .destination-container{
+    grid-template-columns:700px ;
+}
+.destination-container .card{
+  width:30rem;
+  
+}
+}
